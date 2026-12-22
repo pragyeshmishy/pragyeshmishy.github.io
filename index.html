@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pragyesh Ranjan Mishra · Staff Machine Learning Engineer</title>
+<meta name="description" content="Staff Machine Learning Engineer — production GenAI, RAG, LLM systems and optimisation. 1:1 mentorship for ML engineers.">
+<meta property="og:title" content="Pragyesh Ranjan Mishra · Staff Machine Learning Engineer">
+<meta property="og:description" content="Production GenAI, RAG, LLM systems and optimisation. 1:1 mentorship for ML engineers.">
+<meta property="og:image" content="https://pragyeshmishy.github.io/photo.webp">
+<meta property="og:url" content="https://pragyeshmishy.github.io/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://pragyeshmishy.github.io/">
+<link rel="icon" href="photo.webp">
+<style>
+  :root { --bg:#0d1117; --card:#161b22; --line:#30363d; --text:#e6edf3; --muted:#8b949e; --accent:#58a6ff; --green:#3fb950; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { background:var(--bg); color:var(--text); font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .mono { font-family:"SF Mono",Menlo,Consolas,monospace; }
+  nav { position:sticky; top:0; z-index:10; background:rgba(13,17,23,.9); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); }
+  nav .wrap { display:flex; justify-content:space-between; align-items:center; padding:14px 24px; }
+  nav .links a { color:var(--muted); margin-left:20px; font-size:14px; }
+  nav .links a:hover { color:var(--text); text-decoration:none; }
+  .wrap { max-width:980px; margin:0 auto; padding:0 24px; }
+  section { padding:72px 0; border-bottom:1px solid var(--line); }
+  h2 { font-size:28px; margin-bottom:28px; }
+  h2 .num { color:var(--green); font-size:16px; margin-right:10px; }
+  h3 { font-size:18px; margin-bottom:6px; }
+  .hero { padding:110px 0 90px; }
+  .hero .prompt { color:var(--green); margin-bottom:14px; }
+  .hero h1 { font-size:46px; line-height:1.15; }
+  .hero .title { font-size:22px; color:var(--muted); margin:10px 0 22px; }
+  .hero p { max-width:680px; color:#c9d1d9; }
+  .btns { margin-top:30px; display:flex; flex-wrap:wrap; gap:12px; }
+  .btn { padding:10px 18px; border:1px solid var(--line); border-radius:8px; color:var(--text); font-size:15px; }
+  .btn.primary { background:var(--accent); border-color:var(--accent); color:#0d1117; font-weight:600; }
+  .btn:hover { text-decoration:none; border-color:var(--accent); }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:16px; margin-top:32px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px; }
+  .stat b { display:block; font-size:28px; color:var(--accent); }
+  .stat span { color:var(--muted); font-size:14px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:18px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:22px; }
+  .card .tag { color:var(--green); font-size:13px; margin-bottom:10px; }
+  .card p, .card li { color:#c9d1d9; font-size:15px; }
+  .card ul { padding-left:18px; margin-top:8px; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+  .chip { border:1px solid var(--line); border-radius:999px; padding:3px 12px; font-size:13px; color:var(--muted); }
+  .job { display:grid; grid-template-columns:200px 1fr; gap:20px; padding:18px 0; border-top:1px solid var(--line); }
+  .job:first-of-type { border-top:none; }
+  .job .when { color:var(--muted); font-size:14px; }
+  .job p { color:#c9d1d9; font-size:15px; }
+  .contact a { margin-right:22px; }
+  .hero .wrap { display:flex; gap:40px; align-items:center; }
+  .hero img { width:180px; height:180px; border-radius:50%; border:3px solid var(--line); object-fit:cover; flex-shrink:0; }
+  .companies { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin-bottom:36px; }
+  .company { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; }
+  .company b { display:block; } .company span { color:var(--muted); font-size:13px; }
+  .card .lbl { color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.06em; margin-top:12px; }
+  .impact { display:flex; flex-wrap:wrap; gap:8px; margin-top:6px; }
+  .impact span { background:rgba(63,185,80,.12); color:var(--green); border-radius:6px; padding:3px 10px; font-size:13px; }
+  .archive { list-style:none; }
+  .archive li { padding:12px 0; border-top:1px solid var(--line); color:#c9d1d9; font-size:15px; }
+  .archive li b { color:var(--text); }
+  footer { padding:30px 0; color:var(--muted); font-size:14px; text-align:center; }
+  @media (max-width:640px) { .hero .wrap { flex-direction:column-reverse; align-items:flex-start; } .hero img { width:120px; height:120px; } .hero h1 { font-size:34px; } .job { grid-template-columns:1fr; gap:4px; } nav .links a { margin-left:12px; } nav .links .opt { display:none; } }
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="mono" href="#">~/pragyesh</a>
+  <div class="links">
+    <a class="opt" href="#about">about</a>
+    <a href="#work">work</a>
+    <a class="opt" href="#skills">skills</a>
+    <a href="#mentorship">mentorship</a>
+    <a href="#contact">contact</a>
+  </div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div>
+  <div class="prompt mono">$ whoami</div>
+  <h1>Pragyesh Ranjan Mishra</h1>
+  <div class="title">Staff Machine Learning Engineer · GenAI, RAG &amp; LLM Systems</div>
+  <p>10+ years delivering production projects end to end, 8+ of them in ML and GenAI. My work spans multi-tenant RAG platforms, agentic LLM workflows, low-latency serving and constraint-optimisation engines, from the first design doc to on-call in production.</p>
+  <div class="btns">
+    <a class="btn primary" href="https://topmate.io/pragyesh_mishy/2474827" target="_blank" rel="noopener">Book 1:1 mentorship</a>
+    <a class="btn" href="#work">View work</a>
+    <a class="btn" href="https://github.com/pragyeshmishy" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/pragyeshmishy/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  </div>
+  <img src="photo.webp" alt="Pragyesh Ranjan Mishra">
+</div></header>
+
+<section id="about"><div class="wrap">
+  <h2><span class="num mono">01.</span>About</h2>
+  <p>I am a Staff Machine Learning Engineer at Siemens with 10+ years of experience, 8+ of them in ML and GenAI. I own the technical roadmap and architecture for an AI Maintenance Copilot and a Smart Scheduler used across multiple manufacturing tenants. Before Siemens, I was a Lead Data Scientist at Visa, where I worked on credit-risk and sustainability scoring over billions of transactions, and I worked on forecasting and MLOps at Tredence.</p>
+  <div class="stats">
+    <div class="stat"><b>10+</b><span>years of end-to-end production delivery</span></div>
+    <div class="stat"><b>15+</b><span>ML projects delivered</span></div>
+    <div class="stat"><b>~10×</b><span>RAG latency reduction</span></div>
+    <div class="stat"><b>~15×</b><span>LLM platform cost reduction</span></div>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <h2><span class="num mono">02.</span>Where I've shipped</h2>
+  <div class="companies">
+    <div class="company"><b>Siemens</b><span>Staff ML Engineer · 2025 – now</span></div>
+    <div class="company"><b>Visa</b><span>Lead Data Scientist · 2022 – 24</span></div>
+    <div class="company"><b>Tredence</b><span>Senior Data Scientist · 2021 – 22</span></div>
+    <div class="company"><b>Kintry</b><span>Data Scientist · 2018 – 21</span></div>
+  </div>
+
+  <h3 style="margin-bottom:18px">Flagship work</h3>
+  <div class="grid">
+    <div class="card">
+      <div class="tag mono">Siemens · Multi-tenant GenAI / RAG</div>
+      <h3>AI Maintenance Copilot</h3>
+      <div class="lbl">Use case</div><p>Supervisors and technicians across large-scale manufacturing needed grounded guidance to diagnose, track and fix assets, and the first version took 40–45s per answer.</p>
+      <div class="lbl">Solution</div><p>A LangGraph state machine on Azure OpenAI with SSE streaming and multi-agent tool calling (MCP). It uses a Textract OCR → semantic chunking → embeddings pipeline, dual OpenSearch HNSW stores with tenant filtering and reranking, and RAGAS + LLM-as-judge evaluation in Langfuse.</p>
+      <div class="lbl">Impact</div><div class="impact"><span>~10× latency cut (40–45s → 4–5s)</span><span>~15× cost cut</span><span>~6× fewer DynamoDB writes</span></div>
+      <div class="chips"><span class="chip">LangGraph</span><span class="chip">Azure OpenAI</span><span class="chip">OpenSearch</span><span class="chip">RAGAS</span><span class="chip">AWS ECS</span></div>
+    </div>
+    <div class="card">
+      <div class="tag mono">Siemens · Constraint optimisation</div>
+      <h3>Smart Scheduler</h3>
+      <div class="lbl">Use case</div><p>Reactive maintenance work orders were assigned to field crews by hand, which was slow and error-prone.</p>
+      <div class="lbl">Solution</div><p>A Google OR-Tools CP-SAT engine with hard constraints (due dates, skills, availability) and weighted soft objectives (priority, workload, ArcGIS travel time). Bucketing and problem decomposition split it into smaller solvable sub-problems, and a rationale layer explains every unscheduled task.</p>
+      <div class="lbl">Impact</div><div class="impact"><span>~1.2 h → under 11 min (900 tasks)</span><span>Zero hard-constraint violations</span><span>6,000 tasks · 150 crews · 1 h SLA</span></div>
+      <div class="chips"><span class="chip">OR-Tools CP-SAT</span><span class="chip">Python</span><span class="chip">ArcGIS</span><span class="chip">AWS ECS</span></div>
+    </div>
+    <div class="card">
+      <div class="tag mono">Visa · Credit risk</div>
+      <h3>Visa Consumer Transaction Score</h3>
+      <div class="lbl">Use case</div><p>Issuers needed a default-risk signal derived from cardholder spending behaviour and authorisation declines.</p>
+      <div class="lbl">Solution</div><p>Experian zip+4 aggregates were mapped to PAN level and features engineered from CDM tables. A regression scoring model was trained over billions of transaction rows on Spark and Airflow.</p>
+      <div class="lbl">Impact</div><div class="impact"><span>Validated with KS &amp; PSI</span><span>Billions of rows</span></div>
+      <div class="chips"><span class="chip">PySpark</span><span class="chip">Hadoop</span><span class="chip">Airflow</span><span class="chip">SQL</span></div>
+    </div>
+    <div class="card">
+      <div class="tag mono">Visa · Sustainability</div>
+      <h3>Visa Sustainability Index</h3>
+      <div class="lbl">Use case</div><p>Show cardholders and issuers the carbon emissions driven by their purchases, along with offset options.</p>
+      <div class="lbl">Solution</div><p>Carbon intensity (Kg-CO2/USD) and footprint are calculated at cardholder and merchant-segment level for each issuer across the global region.</p>
+      <div class="lbl">Impact</div><div class="impact"><span>Indexed PAN-level score</span><span>Global issuer coverage</span></div>
+      <div class="chips"><span class="chip">PySpark</span><span class="chip">SQL</span><span class="chip">Hadoop</span></div>
+    </div>
+  </div>
+
+  <h3 style="margin:44px 0 6px">Project archive</h3>
+  <ul class="archive">
+    <li><b>FDM Migration</b> · Visa: moved the pipeline to the Federated DataMart with a new CDM table, which allows direct use of lookup tables.</li>
+    <li><b>Hourly Demand Forecasting</b> · Tredence: spoilage forecasts for 2,500 US stores at store × sub-category × hour level, tracked with WAPE in MLflow.</li>
+    <li><b>MLOps / Databricks Migration</b> · Tredence: migrated an ML pipeline from AWS to Databricks with MLflow, Docker on Kubernetes, Terraform and CircleCI CI/CD.</li>
+    <li><b>Telecom Churn &amp; Recharge Propensity</b> · Kintry (Australia): cross-validated classifiers for churn and next-day/week/month recharge.</li>
+    <li><b>CNN Face Biometrics</b> · Kintry (Indonesia): 6,000 images, CNN classifiers deployed to a camera-based attendance system.</li>
+    <li><b>Customer Segmentation</b> · Kintry (UK retail): K-Means segmentation and t-test evaluation of a direct-mail campaign.</li>
+    <li><b><a href="https://github.com/pragyeshmishy/Credit-Card-Default" target="_blank" rel="noopener">Credit Card Default</a></b> · open source: an end-to-end credit-default probability pipeline with data validation, training and batch prediction, and a Dockerfile.</li>
+    <li><b><a href="https://github.com/pragyeshmishy/Flipkart-SentimentAnalysis" target="_blank" rel="noopener">Payment Feedback Sentiment Analysis</a></b> · open source: NLP sentiment model on customer feedback.</li>
+  </ul>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2><span class="num mono">03.</span>Skills</h2>
+  <div class="grid">
+    <div class="card"><h3>GenAI &amp; LLMs</h3><div class="chips"><span class="chip">LangGraph</span><span class="chip">LangChain</span><span class="chip">Agents &amp; MCP</span><span class="chip">Azure OpenAI</span><span class="chip">Bedrock</span><span class="chip">LoRA / QLoRA</span><span class="chip">Guardrails</span></div></div>
+    <div class="card"><h3>RAG &amp; Retrieval</h3><div class="chips"><span class="chip">OpenSearch</span><span class="chip">FAISS / HNSW</span><span class="chip">Chunking</span><span class="chip">Reranking</span><span class="chip">Embedding fine-tuning</span></div></div>
+    <div class="card"><h3>Evaluation &amp; Observability</h3><div class="chips"><span class="chip">RAGAS</span><span class="chip">LLM-as-judge</span><span class="chip">Langfuse</span><span class="chip">A/B tests</span></div></div>
+    <div class="card"><h3>MLOps &amp; Cloud</h3><div class="chips"><span class="chip">AWS</span><span class="chip">FastAPI</span><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">Terraform</span><span class="chip">MLflow</span><span class="chip">GitHub Actions</span></div></div>
+    <div class="card"><h3>ML &amp; Data</h3><div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">PySpark</span><span class="chip">Airflow</span><span class="chip">Snowflake</span><span class="chip">Databricks</span><span class="chip">XGBoost</span></div></div>
+    <div class="card"><h3>Optimisation</h3><div class="chips"><span class="chip">OR-Tools CP-SAT</span><span class="chip">Constraint modelling</span><span class="chip">Problem decomposition</span></div></div>
+  </div>
+</div></section>
+
+<section id="mentorship"><div class="wrap">
+  <h2><span class="num mono">04.</span>1:1 Mentorship</h2>
+  <p style="max-width:700px;color:#c9d1d9">I mentor engineers who are moving into ML/GenAI roles or preparing for senior-level ML interviews. Every session is practical: real systems, real trade-offs and honest feedback.</p>
+  <div class="card" style="margin-top:28px;max-width:520px;border-color:var(--accent)">
+    <div class="tag mono">1:1 video call · 60 min</div>
+    <h3>Mentorship AI/ML careers</h3>
+    <p>Bring a question about your ML career, an interview or a system you are building. You leave with concrete next steps.</p>
+    <p style="margin-top:14px;font-size:26px;font-weight:700;color:var(--text)">₹1,000</p>
+    <div class="btns" style="margin-top:14px"><a class="btn primary" id="book" href="https://topmate.io/pragyesh_mishy/2474827" target="_blank" rel="noopener">Book now</a></div>
+  </div>
+  <h3 style="margin-top:40px">What we can cover</h3>
+  <div class="grid" style="margin-top:18px">
+    <div class="card"><div class="tag mono">Career</div><h3>Break into GenAI / ML Engineering</h3><p>A roadmap, project selection and positioning for moving from data science or SWE into production ML.</p></div>
+    <div class="card"><div class="tag mono">Interview prep</div><h3>Senior / Staff ML mock interviews</h3><p>ML system design, RAG design, ML fundamentals and coding, with structured feedback after each round.</p></div>
+    <div class="card"><div class="tag mono">Hands-on</div><h3>RAG &amp; LLM system review</h3><p>Architecture review of your RAG or agent system: retrieval quality, evaluation, latency, cost and security.</p></div>
+    <div class="card"><div class="tag mono">Profile</div><h3>Resume &amp; portfolio review</h3><p>Impact-focused bullets, ATS keywords and a portfolio that shows production depth.</p></div>
+  </div>
+</div></section>
+
+<section id="contact" style="border-bottom:none"><div class="wrap">
+  <h2><span class="num mono">05.</span>Let's talk</h2>
+  <p style="color:#c9d1d9;margin-bottom:18px">Open to Staff/Senior ML roles, GenAI consulting and mentorship.</p>
+  <div class="contact">
+    <a href="mailto:pragyeshscientist@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/pragyeshmishy/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/pragyeshmishy" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div></section>
+
+<footer class="mono">© 2026 Pragyesh Ranjan Mishra · <a href="https://github.com/pragyeshmishy/pragyeshmishy.github.io">source</a></footer>
+</body>
+</html>
